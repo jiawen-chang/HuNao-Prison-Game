@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>胡闹监狱</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-frame" aria-label="胡闹监狱">
+        <canvas id="game" width="1280" height="720"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="modal">
+            <p class="eyebrow">狗狗乐园收押行动</p>
+            <h1>《胡闹监狱》</h1>
+            <p>
+              狗狗乐园最近抓住了一些犯人，一起和你的好搭子押送这批捣乱的犯人，把他们成功送进监狱吧！
+            </p>
+            <div class="lobby">
+              <label>
+                蓝帽登录名
+                <input id="p1Name" maxlength="8" value="蓝帽" />
+              </label>
+              <label>
+                红章登录名
+                <input id="p2Name" maxlength="8" value="红章" />
+              </label>
+              <label>
+                房间号
+                <input id="roomCode" maxlength="8" value="A07" />
+              </label>
+            </div>
+            <label class="music-toggle">
+              <input id="musicToggle" type="checkbox" />
+              开启轻音乐
+            </label>
+            <button id="startButton" type="button">开始值班</button>
+          </div>
+        </div>
+      </section>
+      <aside class="panel">
+        <h2>操作</h2>
+        <p>蓝帽：<kbd>WASD</kbd> 移动，<kbd>E</kbd> 操作，<kbd>F</kbd> 拍板巴掌</p>
+        <p>红章：<kbd>方向键</kbd> 移动，<kbd>Enter</kbd> 操作，<kbd>Shift</kbd> 拍板巴掌</p>
+        <p><kbd>Space</kbd> 拍照时长按对焦，也可抢快门</p>
+        <p>搜身小游戏：点击犯人身体，或连按 <kbd>Q</kbd> 完成。</p>
+        <p>编号/医疗小游戏：瞄准绿色区，按操作键完成。</p>
+        <p><kbd>R</kbd> 重试，<kbd>N</kbd> 下一章</p>
+        <h2>流程</h2>
+        <ol>
+          <li>门口接收嫌疑人</li>
+          <li>安检搜身与物品袋封存</li>
+          <li>手动对焦拍收押照</li>
+          <li>贴编号，受伤再医疗</li>
+          <li>分类盖章后押送进对应牢房</li>
+        </ol>
+      </aside>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>
